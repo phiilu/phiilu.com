@@ -46,13 +46,13 @@
   "devDependencies": {
     "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/ts-content-mapper": "^0.2.0",
-    "@axe-core/playwright": "^4.14.0",
-    "@oxlint/plugins": "1.94.0",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@oxlint/plugins": "1.95.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "playwright": "^1.65.1",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
-    "typescript": "7.1.0-dev.20261119.1"
+    "typescript": "7.1.0-dev.20261126.1"
   }
 }
